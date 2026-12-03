@@ -13,5 +13,4 @@ My journey began learning C and C++ from my father, which sparked my love for un
 - **Formal Verification**
 ## Currently Working On
 
-- an autuner in rust. 
-https://github.com/axiomzero2/RV8
+browser
